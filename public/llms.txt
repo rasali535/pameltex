@@ -1,0 +1,34 @@
+# Pameltex (Pty) Ltd
+
+> Pameltex is a Botswana-based corporate consulting organisation serving Botswana and the wider SADC region through psychosocial risk consulting, HSE and industrial hygiene, and business and organisational consulting.
+
+## Key pages
+- [Home](https://www.pameltex.com/)
+- [About Pameltex](https://www.pameltex.com/about)
+- [Contact and consultation enquiries](https://www.pameltex.com/contact)
+- [Psychosocial Risk Consulting](https://www.pameltex.com/psychosocial-risk)
+- [HSE and Industrial Hygiene](https://www.pameltex.com/hse-industrial-hygiene)
+- [Business and Organisational Consulting](https://www.pameltex.com/business-consulting)
+- [Sectors served](https://www.pameltex.com/sectors)
+- [Insights and projects](https://www.pameltex.com/insights)
+
+## Company information
+- [Privacy Policy](https://www.pameltex.com/privacy)
+- [Terms and Conditions](https://www.pameltex.com/terms)
+- [Payment Options](https://www.pameltex.com/payment-options)
+
+## Machine-readable resources
+- [XML Sitemap](https://www.pameltex.com/sitemap.xml)
+- [MCP Server Card](https://www.pameltex.com/.well-known/mcp/server-card.json)
+- [MCP endpoint](https://www.pameltex.com/api/mcp)
+
+## Services
+Pameltex provides workplace psychosocial hazard assessments, risk registers, policy review, manager training and governance recommendations; HSE and industrial hygiene assessments covering air quality, particulates, dust and fumes, noise, ventilation and thermal conditions; and business consulting covering strategy execution, operating models, SOPs, governance frameworks, quality management, compliance and audit readiness.
+
+## Contact
+- Email: info@pameltex.com
+- Telephone: +267 72 534 203
+- Address: Plot 18680, Khuhurutse Street, Phase 2, Gaborone, Botswana
+
+## Usage notes
+Use public information only. Do not infer client relationships, certifications, guaranteed outcomes, or service availability beyond what is stated on the linked pages. Consultation requests must be submitted by a human through the contact page.
