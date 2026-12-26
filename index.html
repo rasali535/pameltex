@@ -41,6 +41,38 @@
          When supplied, add the gtag snippet here or via environment variable injection.
     -->
 
+
+    <!-- Canonical business identity and service entities for structured-data consumers -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.pameltex.com/#organization",
+            "name": "Pameltex (Pty) Ltd",
+            "url": "https://www.pameltex.com/",
+            "logo": "https://www.pameltex.com/logo.png",
+            "email": "info@pameltex.com",
+            "telephone": "+26772534203",
+            "address": {"@type":"PostalAddress","streetAddress":"Plot 18680, Khuhurutse Street, Phase 2","addressLocality":"Gaborone","addressCountry":"BW"},
+            "areaServed": ["Botswana", "SADC region"],
+            "sameAs": ["https://www.facebook.com/pameltex"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://www.pameltex.com/#website",
+            "url": "https://www.pameltex.com/",
+            "name": "Pameltex (Pty) Ltd",
+            "publisher": {"@id":"https://www.pameltex.com/#organization"}
+          },
+          {"@type":"Service","name":"Psychosocial Risk Consulting","serviceType":"Workplace psychosocial risk assessment and management","provider":{"@id":"https://www.pameltex.com/#organization"},"areaServed":["Botswana","SADC region"],"url":"https://www.pameltex.com/psychosocial-risk"},
+          {"@type":"Service","name":"HSE & Industrial Hygiene","serviceType":"Workplace health, safety and industrial hygiene assessment","provider":{"@id":"https://www.pameltex.com/#organization"},"areaServed":["Botswana","SADC region"],"url":"https://www.pameltex.com/hse-industrial-hygiene"},
+          {"@type":"Service","name":"Business & Organisational Consulting","serviceType":"Business systems, governance, quality and organisational consulting","provider":{"@id":"https://www.pameltex.com/#organization"},"areaServed":["Botswana","SADC region"],"url":"https://www.pameltex.com/business-consulting"}
+        ]
+      }
+    </script>
+
     <!-- Organisation structured data -->
     <script type="application/ld+json">
         {
@@ -83,6 +115,8 @@
             <li><a href="/insights">Insights &amp; Projects</a></li>
             <li><a href="/about">About Pameltex</a></li>
             <li><a href="/contact">Contact &amp; Request a Consultation</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms and Conditions</a></li>
         </ul>
     </div>
     <script type="module" src="/src/main.jsx"></script>
