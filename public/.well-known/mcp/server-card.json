@@ -1,0 +1,53 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "com.pameltex/public-information",
+    "title": "Pameltex Public Information MCP",
+    "version": "1.0.0"
+  },
+  "description": "Read-only MCP tools for discovering Pameltex company information, consulting services and contact details.",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.pameltex.com/api/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "instructions": "This server exposes public, read-only company information. It does not submit forms, make commitments, or access private customer data.",
+  "tools": [
+    {
+      "name": "get_company_information",
+      "description": "Retrieve Pameltex public company profile and service region.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_consulting_services",
+      "description": "List Pameltex consulting services and their public descriptions.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_contact_details",
+      "description": "Retrieve public Pameltex contact details and consultation enquiry URL.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ]
+}
