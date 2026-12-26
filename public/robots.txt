@@ -1,11 +1,13 @@
 User-agent: *
 Allow: /
 
+# Content usage signals (RFC 9309 extension)
+Content-Signal: search=yes, ai-train=no
+
 # Block form endpoint from indexing
 Disallow: /send_mail.php
 
 # Block legacy counselling pages from being indexed
-# (still served for link preservation; not for search indexing)
 Disallow: /individual-therapy
 Disallow: /what-is-counselling
 Disallow: /booking
